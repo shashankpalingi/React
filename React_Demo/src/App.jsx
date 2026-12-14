@@ -13,7 +13,7 @@ function App() {
 
   return(
     <>  
-      {/* <h3>hello shashank</h3>
+       <h3>hello shashank</h3>
       <Component1/>
       <Component2/> 
       <h1>This is my team</h1>
@@ -22,7 +22,7 @@ function App() {
           return( <MemberCard name={member.name} role={member.role}/>
           ) 
         })
-      } */}
+      }
 
       <StatesDemo/>
 
