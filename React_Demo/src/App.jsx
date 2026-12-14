@@ -7,6 +7,7 @@ import Component1 from './components/com1'
 import Component2 from './components/com2'
 import MemberCard from './components/MemberCard'
 import { team } from './data/data'
+import StatesDemo from './components/StatesDemo'
 
 function App() {
 
@@ -14,16 +15,19 @@ function App() {
     <>  
       {/* <h3>hello shashank</h3>
       <Component1/>
-      <Component2/> */}
+      <Component2/> 
       <h1>This is my team</h1>
       {
         team.map((member)=>{
           return( <MemberCard name={member.name} role={member.role}/>
           ) 
         })
-      }
+      } */}
+
+      <StatesDemo/>
+
+
     </>
   )
 }
-
 export default App
